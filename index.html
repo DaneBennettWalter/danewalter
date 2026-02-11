@@ -105,90 +105,6 @@
             margin-bottom: 2rem;
         }
 
-        /* LINK TREE */
-        .link-tree {
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .link-category {
-            margin-bottom: 1.5rem;
-        }
-
-        .link-category h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: var(--white);
-            margin-bottom: 0.75rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 1px solid rgba(240, 240, 240, 0.06);
-        }
-
-        .link-item {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1rem 1.25rem;
-            background: var(--near-black);
-            border: 1px solid rgba(240, 240, 240, 0.06);
-            border-radius: 8px;
-            text-decoration: none;
-            color: var(--white);
-            transition: all 0.3s;
-            margin-bottom: 0.5rem;
-        }
-
-        .link-item:hover {
-            border-color: var(--accent);
-            transform: translateX(4px);
-        }
-
-        .link-info {
-            display: flex;
-            flex-direction: column;
-            gap: 0.15rem;
-        }
-
-        .link-name {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1rem;
-            font-weight: 600;
-        }
-
-        .link-desc {
-            font-size: 0.8rem;
-            color: var(--gray);
-            font-weight: 300;
-        }
-
-        .link-arrow {
-            font-size: 1.2rem;
-            color: var(--gray);
-            transition: color 0.3s;
-        }
-
-        .link-item:hover .link-arrow {
-            color: var(--accent);
-        }
-
-        .link-status {
-            display: inline-block;
-            font-size: 0.6rem;
-            font-weight: 600;
-            padding: 0.15rem 0.4rem;
-            border-radius: 3px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-left: 0.5rem;
-            vertical-align: middle;
-        }
-
-        .status-live { background: rgba(34, 197, 94, 0.15); color: #22C55E; }
-        .status-building { background: rgba(255, 107, 53, 0.15); color: var(--accent); }
-        .status-coming { background: rgba(136, 136, 136, 0.15); color: var(--gray); }
-
         /* VENTURES */
         .venture {
             display: grid;
@@ -235,7 +151,6 @@
 
         .tag-active { background: rgba(34, 197, 94, 0.15); color: #22C55E; }
         .tag-building { background: rgba(255, 107, 53, 0.15); color: var(--accent); }
-        .tag-past { background: rgba(136, 136, 136, 0.15); color: var(--gray); }
 
         /* RESUME */
         .resume-list {
@@ -345,9 +260,6 @@
                 grid-template-columns: 1fr;
                 gap: 0.25rem;
             }
-            .link-item {
-                padding: 0.85rem 1rem;
-            }
         }
     </style>
 </head>
@@ -365,171 +277,66 @@
                 Still going.
             </p>
             <div class="hero-links">
-                <a href="#projects">Projects</a>
+                <a href="#ventures">Current Ventures</a>
                 <a href="#background">Background</a>
                 <a href="mailto:danebennettwalter@gmail.com">Contact</a>
             </div>
         </div>
 
-        <!-- Projects / Link Tree -->
-        <section id="projects">
-            <div class="section-label">Projects</div>
-
-            <div class="link-category">
-                <h3>🏗️ Construction & Real Estate</h3>
-                <a class="link-item" href="https://cbbtx.org" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">CBBTX <span class="link-status status-live">Live</span></div>
-                        <div class="link-desc">Coastal Bend Builders of Texas — construction, renovation & property development</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://wedemoit.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">We Demo It <span class="link-status status-live">Live</span></div>
-                        <div class="link-desc">Demolition services — fast, clean, done right</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://costplustubs.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Cost Plus Tubs <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">Transparent pricing on bathtub & shower installations</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
+        <!-- Current Ventures -->
+        <section id="ventures">
+            <div class="section-label">Current Ventures</div>
+            <div class="venture">
+                <div class="venture-name">
+                    <a href="https://dao1.earth">DAO1</a>
+                    <span class="venture-tag tag-building">Building</span>
+                </div>
+                <div class="venture-desc">
+                    Tools for shared ownership and collective decision-making. 
+                    Real governance for real communities — no wallets, no gas fees, 
+                    just tap and participate.
+                </div>
             </div>
-
-            <div class="link-category">
-                <h3>🏨 Hospitality & Property</h3>
-                <a class="link-item" href="https://brendlehg.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Hotel Brendle <span class="link-status status-live">Live</span></div>
-                        <div class="link-desc">Historic hotel in Robstown, TX — birthplace of Texas Hold'em</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://homesteadsmtx.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Homestead San Marcos <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">73-acre sustainable housing community — Kingsbury, TX</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://visitwilds.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Visit Wilds <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">Outdoor tourism & adventure experiences</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
+            <div class="venture">
+                <div class="venture-name">
+                    <a href="https://brendlehg.com">Brendle Hotel</a>
+                    <span class="venture-tag tag-active">Active</span>
+                </div>
+                <div class="venture-desc">
+                    Restoring a historic 67-room hotel in Robstown, TX — the town officially 
+                    recognized as the birthplace of Texas Hold'em poker. Active rooms, 
+                    community anchor, and humanitarian hub.
+                </div>
             </div>
-
-            <div class="link-category">
-                <h3>🙏 Community & Culture</h3>
-                <a class="link-item" href="https://robstownhop.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Robstown House of Prayer <span class="link-status status-live">Live</span></div>
-                        <div class="link-desc">Food bank, worship center & community restoration</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://spacecamptx.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">SpaceCamp TX <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">Space industry education, events & community</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
+            <div class="venture">
+                <div class="venture-name">
+                    <a href="https://cbbtx.org">CBBTX</a>
+                    <span class="venture-tag tag-active">Active</span>
+                </div>
+                <div class="venture-desc">
+                    Coastal Bend Builders of Texas. Construction, renovation, and property 
+                    development serving the Corpus Christi region.
+                </div>
             </div>
-
-            <div class="link-category">
-                <h3>💻 Technology</h3>
-                <a class="link-item" href="http://pencraftai.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">PenCraft AI <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">AI-powered writing and content tools</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://wagmi.io" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">WAGMI <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">We're all gonna make it — community & crypto culture</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://4chain.io" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">4Chain <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">Multi-chain protocol infrastructure</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://vapor.capital" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Vapor Capital <span class="link-status status-building">Building</span></div>
-                        <div class="link-desc">DeFi & financial infrastructure</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
+            <div class="venture">
+                <div class="venture-name">
+                    <a href="https://robstownhop.com">Robstown House of Prayer</a>
+                    <span class="venture-tag tag-active">Active</span>
+                </div>
+                <div class="venture-desc">
+                    Food bank, worship center, and community restoration hub 
+                    serving the Robstown community. $120K restoration mission.
+                </div>
             </div>
-
-            <div class="link-category">
-                <h3>📰 Media & Fun</h3>
-                <a class="link-item" href="http://uniparty.news" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Uniparty News <span class="link-status status-coming">Coming Soon</span></div>
-                        <div class="link-desc">Independent political commentary</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://asmon.news" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Asmon News <span class="link-status status-coming">Coming Soon</span></div>
-                        <div class="link-desc">Gaming & internet culture news</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://wesellnoods.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">We Sell Noods <span class="link-status status-coming">Coming Soon</span></div>
-                        <div class="link-desc">Exactly what it sounds like 🍜</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://hack3.art" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Hack3 Art <span class="link-status status-coming">Coming Soon</span></div>
-                        <div class="link-desc">Digital art & creative experiments</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://lgbtc.io" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">LGBTC <span class="link-status status-coming">Coming Soon</span></div>
-                        <div class="link-desc">Let's Get Bitcoin — crypto culture with a wink</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-                <a class="link-item" href="http://boomstick.space" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Boomstick Space <span class="link-status status-coming">Coming Soon</span></div>
-                        <div class="link-desc">Space meets firepower — the fun kind</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
-            </div>
-
-            <div class="link-category">
-                <h3>👥 People</h3>
-                <a class="link-item" href="http://jonpaulstokes.com" target="_blank">
-                    <div class="link-info">
-                        <div class="link-name">Jon Paul Stokes</div>
-                        <div class="link-desc">Friend, collaborator & builder</div>
-                    </div>
-                    <span class="link-arrow">→</span>
-                </a>
+            <div class="venture">
+                <div class="venture-name">
+                    Real Estate
+                    <span class="venture-tag tag-active">Active</span>
+                </div>
+                <div class="venture-desc">
+                    Multi-property portfolio across South Texas. Acquisitions, 
+                    renovations, and management.
+                </div>
             </div>
         </section>
 
@@ -543,7 +350,7 @@
                 <li><strong>Launched</strong> motorsports and vacation rental ventures</li>
                 <li><strong>Acquiring and revitalizing</strong> historic properties in South Texas</li>
                 <li><strong>Creating</strong> food bank and resource center in Robstown</li>
-                <li><strong>Building</strong> AI-powered business management software</li>
+                <li><strong>Building</strong> governance and ownership tools for real communities</li>
                 <li>Mostly self-funded — started at 14 — lifelong entrepreneur</li>
             </ul>
         </section>
